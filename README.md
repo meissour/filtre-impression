@@ -6,7 +6,7 @@
 
 ### [⬇️ تحميل البرنامج (النسخة 3.9)](https://github.com/meissour/filtre-impression/releases/latest/download/Filtre-Impression-Setup.exe)
 
-**سبع أيام تجربة فابور.** للتفعيل والأسئلة، واتساب: [<bdi dir="ltr">+212 702-419492</bdi>](https://wa.me/212702419492)
+**سبع أيام تجربة فابور.** للتفعيل والأسئلة، واتساب: [0702419492](https://wa.me/212702419492)
 
 ![البرنامج](img/main.jpg)
 
